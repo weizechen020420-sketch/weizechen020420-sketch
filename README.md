@@ -1,8 +1,21 @@
-# Software reliability, AI evaluation and data
+# From wrist signals to reliable AI services
 
-I’m interested in remote teams that build software for people in different markets. My background is in electronic information engineering and biomedical engineering. I use Python, SQL and JavaScript to investigate where a system fails and give the next engineer a way to reproduce it.
+My background is in electronic information engineering and biomedical engineering. I’m interested in remote teams building connected devices, applied AI and reliable software for international users.
 
-[**All projects**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**Recover a failed import**](https://weizechen020420-sketch.github.io/syncclinic/#restart-3) · [**Review an AI incident**](https://weizechen020420-sketch.github.io/service-atlas/) · [**Test a translation**](https://weizechen020420-sketch.github.io/localeproof/)
+[**Try the motion lab**](https://weizechen020420-sketch.github.io/motion-relay/) · [**Compare models**](https://weizechen020420-sketch.github.io/motion-relay/review.html) · [**Engineering path**](https://github.com/weizechen020420-sketch/engineering-portfolio/blob/main/PATH.md) · [**All projects**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**中文导读**](https://github.com/weizechen020420-sketch/motion-relay/blob/main/GUIDE.md)
+
+### Which prediction should go first after an outage?
+
+[![In a simulated outage, serving reviews first gets 36 more requests in on time and costs 11 timely correct labels.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/motion.svg)](https://weizechen020420-sketch.github.io/motion-relay/#delivery)
+
+[Motion Relay](https://github.com/weizechen020420-sketch/motion-relay) follows seven wrist actions through signal processing, classification, offline queues and a local HTTP receiver. I used AI assistance to build this study around public recordings and simulated failures.
+
+- **Model evaluation.** [Compare the errors](https://weizechen020420-sketch.github.io/motion-relay/#model). Adding rhythm features corrected 73 predictions and introduced 20 errors on the same 16 participants. A new group is needed for validation.
+- **Neural inference.** [Compare model budgets](https://weizechen020420-sketch.github.io/motion-relay/review.html#neural). A small network scored 578/705. Packing its weights reduced static storage by 64.5% for numeric arrays. Computation stays in float32.
+- **Edge software.** [Check the C99 port](https://github.com/weizechen020420-sketch/motion-relay/blob/main/PARITY.md). Python, JavaScript and C agree on 705 decisions. Model accuracy is measured separately.
+- **Backend reliability.** [Inspect a lost reply](https://github.com/weizechen020420-sketch/motion-relay/blob/main/RECEIVER.md). After six retries and six database reopens, 78 HTTP requests leave 72 distinct rows.
+
+[Change the message order](https://weizechen020420-sketch.github.io/motion-relay/review.html#orders) · [Check a draft report in English and Chinese](https://weizechen020420-sketch.github.io/motion-relay/review.html#claims)
 
 ### A global dashboard says 99%. What did customers in Asia experience?
 
