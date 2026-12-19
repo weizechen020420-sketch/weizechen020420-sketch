@@ -1,24 +1,24 @@
-# Hardware testing, AI evaluation and data quality
+# AI evaluation and product analytics
 
-My background is in electronic information engineering and biomedical engineering. I build test systems that trace a decision back to a measurement, a source document or a specific line in a log.
+I’m interested in remote software teams working across languages and time zones. My background is in electronic information engineering and biomedical engineering. My projects explore how to test a change, explain a failure and give the next person enough evidence to reproduce it.
 
-[**Engineering portfolio**](https://github.com/weizechen020420-sketch/engineering-portfolio)　·　[**耳机固件验收台**](https://weizechen020420-sketch.github.io/wearcheck/)　·　[**储能遥测对账**](https://weizechen020420-sketch.github.io/packetledger/grid-report.html)
+[**Project index**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**Interactive search review**](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) · [**SQL experiment analysis**](https://weizechen020420-sketch.github.io/liftcheck/mix.html)
 
-### Would you ship this firmware?
+### Would you ship a search change that passed all 30 development cases?
 
-[![Earbud test chart. Firmware B passes five more pairs, but two previously healthy pairs fail.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/68c5b660f6b112b5f968dd1f43c8328d7ab4ffab/paired.svg)](https://weizechen020420-sketch.github.io/wearcheck/)
+[![Bilingual search review. The new policy passes all known pairs but drops from eight correct pairs to seven on new questions.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/release.svg)](https://weizechen020420-sketch.github.io/scopebench/review.html#H23)
 
-[WearCheck](https://github.com/weizechen020420-sketch/wearcheck) compares both ears of the same 24 devices. Select **E14** to trace the current and wake delay. Open **AI 报告核验** to see why a report that clears E04 fails review. Under **复测安排**, set a one-hour budget and require every new failure to get a bench slot.
+A customer asks which currencies they can select. The new search returns an invoice download guide in English and declines in Chinese. [Inspect the article](https://weizechen020420-sketch.github.io/scopebench/review.html#H23), [read the release decision](https://github.com/weizechen020420-sketch/scopebench/blob/main/DECISION.md) or [check the merged change and Linux test runs](https://github.com/weizechen020420-sketch/scopebench/pull/1).
 
-### Other investigations
+### Selected work
 
-| Question | Interactive example | Source |
-| --- | --- | --- |
-| Can 20 cloud receipts still leave three measurements missing? | [Edge and cloud reconciliation](https://weizechen020420-sketch.github.io/packetledger/grid-report.html) | [Python · SQLite](https://github.com/weizechen020420-sketch/packetledger) |
-| How much does a sensor forecast gain from seeing tomorrow’s reading? | [Simulated outages on a public CO₂ series](https://weizechen020420-sketch.github.io/gapbench/) | [Time series · Ridge regression](https://github.com/weizechen020420-sketch/gapbench) |
-| Does a bilingual system still cite the right procedure after translation? | [Compare the original and translated queries](https://weizechen020420-sketch.github.io/scopebench/counterfactual.html) | [Information retrieval](https://github.com/weizechen020420-sketch/scopebench) |
-| What happens when a product team checks an experiment 20 times? | [Change the stopping rule](https://weizechen020420-sketch.github.io/liftcheck/peeking.html) | [Experiment design](https://github.com/weizechen020420-sketch/liftcheck) |
+| Question | Evidence |
+| --- | --- |
+| Can a second reviewer catch an unsupported citation? | [Two AI-assisted reading sessions](https://github.com/weizechen020420-sketch/scopebench/blob/main/AI_REVIEW.md) · [Python scorer](https://github.com/weizechen020420-sketch/scopebench/blob/main/model_eval.py) |
+| How would the next support engineer reproduce the problem? | [English customer replies, reproduction steps and acceptance criteria](https://github.com/weizechen020420-sketch/scopebench/blob/main/SUPPORT.md) |
+| Did the new workflow work better, or were the cases easier? | [Three simulated experiments](https://weizechen020420-sketch.github.io/liftcheck/mix.html) · [SQLite query](https://github.com/weizechen020420-sketch/liftcheck/blob/main/mix.sql) · [Operations brief](https://github.com/weizechen020420-sketch/liftcheck/blob/main/BRIEF.md) |
+| What happens when a review queue has only 30 slots? | [Routing thresholds and capacity limits](https://github.com/weizechen020420-sketch/ai-release-eval#how-many-reviews-will-fit) |
 
-For offline analysis, explore [CT reconstruction on a synthetic phantom](https://github.com/weizechen020420-sketch/device-evidence-lab#4-how-many-projections-does-the-reconstruction-need) and [review capacity for automated routing](https://github.com/weizechen020420-sketch/ai-release-eval#how-many-reviews-will-fit).
+I also work with [public sensor readings](https://weizechen020420-sketch.github.io/gapbench/) and [simulated firmware tests](https://weizechen020420-sketch.github.io/wearcheck/). These personal projects use public data or synthetic examples. The repositories include the assumptions and instructions for repeating each analysis.
 
-项目采用独立编写的案例、模拟设备日志和注明来源的公开观测数据。仓库保留样例、计算方法、失败案例和复现步骤。
+中文入口　[发票币种错引](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) · [客服实验](https://weizechen020420-sketch.github.io/liftcheck/mix.html) · [项目与复算方法](https://github.com/weizechen020420-sketch/engineering-portfolio)
