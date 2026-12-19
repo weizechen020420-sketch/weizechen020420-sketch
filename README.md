@@ -1,24 +1,25 @@
-# AI evaluation and product analytics
+# Software reliability, AI evaluation and data
 
-I’m interested in remote software teams working across languages and time zones. My background is in electronic information engineering and biomedical engineering. My projects explore how to test a change, explain a failure and give the next person enough evidence to reproduce it.
+I’m interested in remote teams that build software for people in different markets. My background is in electronic information engineering and biomedical engineering. I use Python, SQL and JavaScript to investigate where a system fails and give the next engineer a way to reproduce it.
 
-[**Project index**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**Interactive search review**](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) · [**SQL experiment analysis**](https://weizechen020420-sketch.github.io/liftcheck/mix.html)
+[**All projects**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**Recover a failed import**](https://weizechen020420-sketch.github.io/syncclinic/#restart-3) · [**Review an AI incident**](https://weizechen020420-sketch.github.io/service-atlas/) · [**Test a translation**](https://weizechen020420-sketch.github.io/localeproof/)
 
-### Would you ship a search change that passed all 30 development cases?
+### A global dashboard says 99%. What did customers in Asia experience?
 
-[![Bilingual search review. The new policy passes all known pairs but drops from eight correct pairs to seven on new questions.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/release.svg)](https://weizechen020420-sketch.github.io/scopebench/review.html#H23)
+[![A synthetic incident in Service Atlas. The global on-time target passes while Asia Pacific falls to 93.057%. Neither fallback meets both regional targets.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/regions.svg)](https://weizechen020420-sketch.github.io/service-atlas/)
 
-A customer asks which currencies they can select. The new search returns an invoice download guide in English and declines in Chinese. [Inspect the article](https://weizechen020420-sketch.github.io/scopebench/review.html#H23), [read the release decision](https://github.com/weizechen020420-sketch/scopebench/blob/main/DECISION.md) or [check the merged change and Linux test runs](https://github.com/weizechen020420-sketch/scopebench/pull/1).
+In this simulated incident, 408 of 5,876 Asia-Pacific requests missed the deadline. A backup model reduced misses to 35, but too many timely replies were invalid. [Switch regions and routing policies](https://weizechen020420-sketch.github.io/service-atlas/) or [check the calculation](https://github.com/weizechen020420-sketch/service-atlas/blob/main/atlas.py).
 
-### Selected work
+### Explore the work
 
-| Question | Evidence |
-| --- | --- |
-| Can a second reviewer catch an unsupported citation? | [Two AI-assisted reading sessions](https://github.com/weizechen020420-sketch/scopebench/blob/main/AI_REVIEW.md) · [Python scorer](https://github.com/weizechen020420-sketch/scopebench/blob/main/model_eval.py) |
-| How would the next support engineer reproduce the problem? | [English customer replies, reproduction steps and acceptance criteria](https://github.com/weizechen020420-sketch/scopebench/blob/main/SUPPORT.md) |
-| Did the new workflow work better, or were the cases easier? | [Three simulated experiments](https://weizechen020420-sketch.github.io/liftcheck/mix.html) · [SQLite query](https://github.com/weizechen020420-sketch/liftcheck/blob/main/mix.sql) · [Operations brief](https://github.com/weizechen020420-sketch/liftcheck/blob/main/BRIEF.md) |
-| What happens when a review queue has only 30 slots? | [Routing thresholds and capacity limits](https://github.com/weizechen020420-sketch/ai-release-eval#how-many-reviews-will-fit) |
+| Area | Try it | See how it works |
+| --- | --- | --- |
+| API integration | [Interrupt page two of a ticket import](https://weizechen020420-sketch.github.io/syncclinic/#restart-3) | [HTTP and SQLite recovery](https://github.com/weizechen020420-sketch/syncclinic) · [Index trade-offs](https://github.com/weizechen020420-sketch/syncclinic/blob/main/INDEXING.md) |
+| Internationalization | [Find a missing variable](https://weizechen020420-sketch.github.io/localeproof/) · [Test German and Arabic layouts](https://weizechen020420-sketch.github.io/localeproof/preview.html) | [Shared browser and Node.js rules](https://github.com/weizechen020420-sketch/localeproof) |
+| AI evaluation | [Inspect a misleading invoice citation](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) | [Change review](https://github.com/weizechen020420-sketch/scopebench/pull/1) · [Support handoff](https://github.com/weizechen020420-sketch/scopebench/blob/main/SUPPORT.md) |
+| Product analytics | [Compare three support experiments](https://weizechen020420-sketch.github.io/liftcheck/mix.html) | [SQL](https://github.com/weizechen020420-sketch/liftcheck/blob/main/mix.sql) · [Decision brief](https://github.com/weizechen020420-sketch/liftcheck/blob/main/BRIEF.md) |
+| Engineering data | [Forecast a sensor outage](https://weizechen020420-sketch.github.io/gapbench/) · [Compare firmware versions](https://weizechen020420-sketch.github.io/wearcheck/) | [Public data and methods](https://github.com/weizechen020420-sketch/gapbench/blob/main/DATA.md) · [Device acceptance criteria](https://github.com/weizechen020420-sketch/wearcheck/blob/main/PRODUCT.md) |
 
-I also work with [public sensor readings](https://weizechen020420-sketch.github.io/gapbench/) and [simulated firmware tests](https://weizechen020420-sketch.github.io/wearcheck/). These personal projects use public data or synthetic examples. The repositories include the assumptions and instructions for repeating each analysis.
+These AI-assisted personal projects use synthetic examples or cited public data. The repos include runnable tests, reported failures and instructions to reproduce the results.
 
-中文入口　[发票币种错引](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) · [客服实验](https://weizechen020420-sketch.github.io/liftcheck/mix.html) · [项目与复算方法](https://github.com/weizechen020420-sketch/engineering-portfolio)
+中文入口　[接口中断恢复](https://weizechen020420-sketch.github.io/syncclinic/#cycle-2) · [亚太服务故障](https://weizechen020420-sketch.github.io/service-atlas/) · [多语言排版检查](https://weizechen020420-sketch.github.io/localeproof/preview.html#guide) · [作品总览](https://github.com/weizechen020420-sketch/engineering-portfolio)
