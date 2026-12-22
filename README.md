@@ -2,7 +2,7 @@
 
 I'm a biomedical engineering graduate student with a background in electronic information engineering. This portfolio explores connected-device software, focusing on what happens when a sensor, a model or a network fails.
 
-**Project scope:** Independent, AI-assisted projects using public data and simulated failures. Real-device, clinical and production use require separate validation.
+**Project scope:** Public-data experiments. Real-device, clinical and production use  require separate validation.
 
 **[Start with the interactive tour](https://weizechen020420-sketch.github.io/motion-relay/tour.html)** · [All 12 projects](https://github.com/weizechen020420-sketch/engineering-portfolio#readme) · [中文路线](https://github.com/weizechen020420-sketch/engineering-portfolio/blob/main/PATH.md#中文导读)
 
