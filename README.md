@@ -1,38 +1,25 @@
-# From wrist signals to reliable AI services
+# From sensor signals to reliable AI services
 
-My background is in electronic information engineering and biomedical engineering. I’m interested in remote teams building connected devices, applied AI and reliable software for international users.
+I’m a biomedical engineering graduate student with a background in electronic information engineering. I build and test software for connected devices, with a focus on what happens when a sensor, a model or a network fails.
 
-[**Try the motion lab**](https://weizechen020420-sketch.github.io/motion-relay/) · [**Compare models**](https://weizechen020420-sketch.github.io/motion-relay/review.html) · [**Engineering path**](https://github.com/weizechen020420-sketch/engineering-portfolio/blob/main/PATH.md) · [**All projects**](https://github.com/weizechen020420-sketch/engineering-portfolio) · [**中文导读**](https://github.com/weizechen020420-sketch/motion-relay/blob/main/GUIDE.md)
+**[Start with the interactive tour](https://weizechen020420-sketch.github.io/motion-relay/tour.html)** · [All 12 projects](https://github.com/weizechen020420-sketch/engineering-portfolio#readme) · [中文路线](https://github.com/weizechen020420-sketch/engineering-portfolio/blob/main/PATH.md#中文导读)
 
-### Which prediction should go first after an outage?
+## One prediction, five engineering questions
 
-[![In a simulated outage, serving reviews first gets 36 more requests in on time and costs 11 timely correct labels.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/motion.svg)](https://weizechen020420-sketch.github.io/motion-relay/#delivery)
+A wrist tracker classifies a movement as walking. What has to go right before a user can trust the result?
 
-[Motion Relay](https://github.com/weizechen020420-sketch/motion-relay) follows seven wrist actions through signal processing, classification, offline queues and a local HTTP receiver. I used AI assistance to build this study around public recordings and simulated failures.
+| Stage | Question | Project |
+| :--- | :--- | :--- |
+| 01 · Measurement | Did the sensor freeze, or did the wearer stop moving? | [Device Evidence Lab](https://github.com/weizechen020420-sketch/device-evidence-lab#readme) |
+| 02 · Edge AI | Does the classifier work on a new wearer? | [Motion Relay](https://github.com/weizechen020420-sketch/motion-relay#readme) |
+| 03 · Delivery | Did a retry create a duplicate or fill a gap? | [PacketLedger](https://github.com/weizechen020420-sketch/packetledger#readme) |
+| 04 · Services | Can a global average hide a regional outage? | [Service Atlas](https://github.com/weizechen020420-sketch/service-atlas#readme) |
+| 05 · AI evaluation | Does the cited evidence support the answer in both languages? | [ScopeBench](https://github.com/weizechen020420-sketch/scopebench#readme) |
 
-- **Model evaluation.** [Compare the errors](https://weizechen020420-sketch.github.io/motion-relay/#model). Adding rhythm features corrected 73 predictions and introduced 20 errors on the same 16 participants. A new group is needed for validation.
-- **Neural inference.** [Compare model budgets](https://weizechen020420-sketch.github.io/motion-relay/review.html#neural). A small network scored 578/705. Packing its weights reduced static storage by 64.5% for numeric arrays. Computation stays in float32.
-- **Edge software.** [Check the C99 port](https://github.com/weizechen020420-sketch/motion-relay/blob/main/PARITY.md). Python, JavaScript and C agree on 705 decisions. Model accuracy is measured separately.
-- **Backend reliability.** [Inspect a lost reply](https://github.com/weizechen020420-sketch/motion-relay/blob/main/RECEIVER.md). After six retries and six database reopens, 78 HTTP requests leave 72 distinct rows.
+## A decision from Motion Relay
 
-[Change the message order](https://weizechen020420-sketch.github.io/motion-relay/review.html#orders) · [Check a draft report in English and Chinese](https://weizechen020420-sketch.github.io/motion-relay/review.html#claims)
+In a simulated outage, prioritizing human review delivered **36 more review requests** on time, but **11 fewer correct automatic labels** met the same deadline. [Switch the queue policy](https://weizechen020420-sketch.github.io/motion-relay/#delivery) to see which predictions were delayed.
 
-### A global dashboard says 99%. What did customers in Asia experience?
+[Reproduce the experiment](https://github.com/weizechen020420-sketch/motion-relay/blob/main/PIPELINE.md) · [Read the engineering notes](https://github.com/weizechen020420-sketch/engineering-portfolio/blob/main/PATH.md) · [Check the test runs](https://github.com/weizechen020420-sketch/motion-relay/actions)
 
-[![A synthetic incident in Service Atlas. The global on-time target passes while Asia Pacific falls to 93.057%. Neither fallback meets both regional targets.](https://raw.githubusercontent.com/weizechen020420-sketch/engineering-portfolio/main/regions.svg)](https://weizechen020420-sketch.github.io/service-atlas/)
-
-In this simulated incident, 408 of 5,876 Asia-Pacific requests missed the deadline. A backup model reduced misses to 35, but too many timely replies were invalid. [Switch regions and routing policies](https://weizechen020420-sketch.github.io/service-atlas/) or [check the calculation](https://github.com/weizechen020420-sketch/service-atlas/blob/main/atlas.py).
-
-### Explore the work
-
-| Area | Try it | See how it works |
-| --- | --- | --- |
-| API integration | [Interrupt page two of a ticket import](https://weizechen020420-sketch.github.io/syncclinic/#restart-3) | [HTTP and SQLite recovery](https://github.com/weizechen020420-sketch/syncclinic) · [Index trade-offs](https://github.com/weizechen020420-sketch/syncclinic/blob/main/INDEXING.md) |
-| Internationalization | [Find a missing variable](https://weizechen020420-sketch.github.io/localeproof/) · [Test German and Arabic layouts](https://weizechen020420-sketch.github.io/localeproof/preview.html) | [Shared browser and Node.js rules](https://github.com/weizechen020420-sketch/localeproof) |
-| AI evaluation | [Inspect a misleading invoice citation](https://weizechen020420-sketch.github.io/scopebench/review.html#H23) | [Change review](https://github.com/weizechen020420-sketch/scopebench/pull/1) · [Support handoff](https://github.com/weizechen020420-sketch/scopebench/blob/main/SUPPORT.md) |
-| Product analytics | [Compare three support experiments](https://weizechen020420-sketch.github.io/liftcheck/mix.html) | [SQL](https://github.com/weizechen020420-sketch/liftcheck/blob/main/mix.sql) · [Decision brief](https://github.com/weizechen020420-sketch/liftcheck/blob/main/BRIEF.md) |
-| Engineering data | [Forecast a sensor outage](https://weizechen020420-sketch.github.io/gapbench/) · [Compare firmware versions](https://weizechen020420-sketch.github.io/wearcheck/) | [Public data and methods](https://github.com/weizechen020420-sketch/gapbench/blob/main/DATA.md) · [Device acceptance criteria](https://github.com/weizechen020420-sketch/wearcheck/blob/main/PRODUCT.md) |
-
-These AI-assisted personal projects use synthetic examples or cited public data. The repos include runnable tests, reported failures and instructions to reproduce the results.
-
-中文入口　[接口中断恢复](https://weizechen020420-sketch.github.io/syncclinic/#cycle-2) · [亚太服务故障](https://weizechen020420-sketch.github.io/service-atlas/) · [多语言排版检查](https://weizechen020420-sketch.github.io/localeproof/preview.html#guide) · [作品总览](https://github.com/weizechen020420-sketch/engineering-portfolio)
+These are independent, AI-assisted projects using public data and simulated failures.
